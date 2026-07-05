@@ -1,0 +1,21 @@
+package com.webapp.FirstSB;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class FirstSbpApplication {
+
+	public static void main(String[]	 args) {
+		SpringApplication.run(FirstSbpApplication.class, args);
+		System.out.println("Hello World");
+		
+		@Autowired
+		private UserService userService;
+		
+		userService.registerUser();
+		
+	}
+
+}

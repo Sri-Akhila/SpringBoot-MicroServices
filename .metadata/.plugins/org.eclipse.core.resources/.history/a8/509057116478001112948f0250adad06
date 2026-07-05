@@ -1,0 +1,32 @@
+package com.webapp.customer.service;
+
+import java.util.List;
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.webapp.customer.model.Customer;
+import com.webapp.customer.repository.CutomerRepository;
+
+@Service
+public class CustomerService {
+	
+	@Autowired
+	CutomerRepository customerRepo;
+	
+	public Customer addcustomer(Customer customer) {
+		return customerRepo.save(customer);
+		
+	}
+	
+	//All customers
+	public List<Customer> fetchallcust(){
+		return customerRepo.findAll();
+	}
+	
+	//Customer by Id
+	public Optional<Customer> findcustById(int custid) {
+		return customerRepo.findById(custid);
+	}
+}

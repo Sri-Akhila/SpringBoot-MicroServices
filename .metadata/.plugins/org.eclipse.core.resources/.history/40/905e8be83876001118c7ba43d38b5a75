@@ -1,0 +1,22 @@
+<center>
+	<form action="addEmp">
+		<table>
+			<tr>
+				<td>EmpNo:</td>
+				<td><name="Employee Id" value="empId"/></td>
+			</tr>
+			<tr>
+							<td>EmpName:</td>
+							<td><name="Employee Name" value="empName"/></td>
+						</tr>
+						<tr>
+										<td>EmpAddress:</td>
+										<td><name="Employee Address" value="empAdd"/></td>
+									</tr>
+									<tr>
+										<td><name="Submit" value="submit"/></td>
+										<td><name="Reset" value="reset"/></td>
+									</tr>
+		</table>
+	</form>
+</center>

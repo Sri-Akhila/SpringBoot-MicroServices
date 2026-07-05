@@ -1,0 +1,124 @@
+0:36:37 Tab16 FinishNav193
+0:36:37 Tab16 PageLoad
+0:36:38 Memory Pressure: Moderate
+0:36:47 Tab16 StartNav194 #typed
+0:36:47 Tab16 FinishNav194
+0:36:47 Tab16 PageLoad
+0:36:48 Memory Pressure: Moderate
+0:36:58 Memory Pressure: Moderate
+0:37:04 Tab16 StartNav195 #typed
+0:37:04 Tab16 FinishNav195
+0:37:04 Tab16 PageLoad
+0:37:07 Tab16 StartNav196 #typed
+0:37:07 Tab16 FinishNav196
+0:37:07 Tab16 PageLoad
+0:37:08 Memory Pressure: Moderate
+0:37:18 Memory Pressure: Moderate
+0:37:28 Memory Pressure: Moderate
+0:37:38 Memory Pressure: None
+0:37:50 Tab16 StartNav197 #typed
+0:37:50 Tab16 FinishNav197
+0:37:50 Tab16 PageLoad
+0:37:53 Tab16 StartNav198 #typed
+0:37:53 Tab16 FinishNav198
+0:37:53 Tab16 PageLoad
+0:38:28 Tab16 StartNav199 #typed
+0:38:28 Tab16 FinishNav199
+0:38:28 Tab16 PageLoad
+0:38:29 Tab16 StartNav200 #typed
+0:38:29 Tab16 FinishNav200
+0:38:29 Tab16 PageLoad
+0:38:29 Tab16 StartNav201 #typed
+0:38:29 Tab16 FinishNav201
+0:38:29 Tab16 PageLoad
+0:38:34 Tab16 StartNav202 #typed
+0:38:34 Tab16 FinishNav202
+0:38:34 Tab16 PageLoad
+0:38:35 Tab16 StartNav203 #typed
+0:38:35 Tab16 FinishNav203
+0:38:35 Tab16 PageLoad
+0:42:04 Memory Pressure: Moderate
+0:42:14 Memory Pressure: Moderate
+0:42:24 Memory Pressure: Moderate
+0:42:34 Memory Pressure: Moderate
+0:42:44 Memory Pressure: None
+0:42:47 Tab16 StartNav204 #typed
+0:42:47 Tab16 FinishNav204
+0:42:47 Tab16 PageLoad
+0:42:51 Tab16 StartNav205 #typed
+0:42:51 Tab16 FinishNav205 ERR_ABORTED
+0:42:51 Tab16 StartNav206 #typed
+0:42:51 Tab16 FinishNav206
+0:42:51 Tab16 PageLoad
+0:43:19 Tab16 StartNav207 #typed
+0:43:19 Tab16 FinishNav207 ERR_ABORTED
+0:43:19 Tab16 StartNav208 #typed
+0:43:19 Tab16 FinishNav208
+0:43:19 Tab16 PageLoad
+0:43:19 Tab16 StartNav209 #typed
+0:43:19 Tab16 FinishNav209
+0:43:19 Tab16 PageLoad
+0:44:14 Memory Pressure: Moderate
+0:44:19 Memory Pressure: None
+0:44:29 Memory Pressure: Moderate
+0:44:39 Memory Pressure: Moderate
+0:44:49 Memory Pressure: Moderate
+0:44:59 Memory Pressure: Moderate
+0:45:09 Memory Pressure: Moderate
+0:45:19 Memory Pressure: Moderate
+0:45:29 Memory Pressure: Moderate
+0:45:39 Memory Pressure: Moderate
+0:45:49 Memory Pressure: Moderate
+0:45:59 Memory Pressure: Moderate
+0:46:01 Tab16 StartNav210 #typed
+0:46:01 Tab16 FinishNav210
+0:46:01 Tab16 PageLoad
+0:46:02 Tab16 StartNav211 #typed
+0:46:02 Tab16 FinishNav211
+0:46:02 Tab16 PageLoad
+0:46:03 Tab16 StartNav212 #typed
+0:46:03 Tab16 FinishNav212 ERR_ABORTED
+0:46:03 Tab16 StartNav213 #typed
+0:46:03 Tab16 FinishNav213
+0:46:03 Tab16 PageLoad
+0:46:03 Tab16 StartNav214 #typed
+0:46:03 Tab16 FinishNav214
+0:46:03 Tab16 PageLoad
+0:46:08 Tab16 StartNav215 #typed
+0:46:08 Tab16 FinishNav215
+0:46:08 Tab16 PageLoad
+0:46:09 Memory Pressure: Moderate
+0:46:10 Tab16 StartNav216 #typed
+0:46:10 Tab16 FinishNav216
+0:46:10 Tab16 PageLoad
+0:46:13 Tab16 StartNav217 #typed
+0:46:13 Tab16 FinishNav217
+0:46:13 Tab16 PageLoad
+0:46:15 Tab16 StartNav218 #typed
+0:46:15 Tab16 FinishNav218
+0:46:15 Tab16 PageLoad
+0:46:17 Tab16 StartNav219 #typed
+0:46:17 Tab16 FinishNav219 ERR_ABORTED
+0:46:17 Tab16 StartNav220 #typed
+0:46:17 Tab16 FinishNav220
+0:46:17 Tab16 PageLoad
+0:46:19 Memory Pressure: Moderate
+0:46:29 Memory Pressure: Moderate
+0:46:31 Tab16 StartNav221 #typed
+0:46:31 Tab16 FinishNav221
+0:46:31 Tab16 PageLoad
+0:46:32 Tab16 StartNav222 #typed
+0:46:32 Tab16 FinishNav222
+0:46:32 Tab16 PageLoad
+0:46:39 Memory Pressure: Moderate
+0:46:49 Memory Pressure: Moderate
+0:46:59 Memory Pressure: Moderate
+0:47:09 Memory Pressure: Moderate
+0:47:19 Memory Pressure: Moderate
+0:47:29 Memory Pressure: Moderate
+0:47:39 Memory Pressure: Moderate
+0:47:44 Memory Pressure: None
+0:48:29 Tab16 StartNav223 #typed
+0:48:29 Tab16 FinishNav223
+0:48:29 Tab16 PageLoad
+0:48:33 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

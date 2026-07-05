@@ -1,0 +1,5 @@
+package com.webapp.customer.controller;
+
+public class CustomerController {
+
+}

@@ -1,0 +1,11 @@
+package com.webapp.FirstSB;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class UserService {
+	
+	public void registerUser() {
+		System.out.println("Registered User Successfully");
+	}
+}

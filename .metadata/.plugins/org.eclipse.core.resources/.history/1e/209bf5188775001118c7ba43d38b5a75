@@ -1,0 +1,16 @@
+<center>
+	<form action="/addEmp">
+		<tr>
+			<td>No:</td>
+			<td><input type="number" name="EmpId"/>td></td>
+		</tr>
+		<tr>
+			<td>Name</td>
+			<td><input type="text" name="EmpName"/>td></td>
+		</tr>
+		<tr>
+					<td>Address</td>
+					<td><input type="text" name="EmpAddress"/>td></td>
+				</tr>
+	</form>
+</center>

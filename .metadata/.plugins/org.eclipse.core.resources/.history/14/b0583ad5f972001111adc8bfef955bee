@@ -1,0 +1,6 @@
+package com.webapp.FirstSB;
+
+@Component
+public class UserService {
+
+}

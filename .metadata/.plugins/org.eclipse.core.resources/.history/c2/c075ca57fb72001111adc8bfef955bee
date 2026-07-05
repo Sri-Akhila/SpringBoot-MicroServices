@@ -1,0 +1,16 @@
+package com.webapp.FirstSB;
+
+import com.webapp.FirstSB.EmailService;
+import org.springframework.stereotype.Component;
+
+@Component
+public class UserService {
+	
+	public UserService(EmailService emailservice) {
+		this.emailService = emailService;
+	}
+	public void registerUser() {
+		System.out.println("User Registered Successfully");
+		
+	}
+}

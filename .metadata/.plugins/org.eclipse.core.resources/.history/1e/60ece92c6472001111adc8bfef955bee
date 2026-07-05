@@ -1,0 +1,20 @@
+package com.webapp.FirstSB;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+
+@Component
+public class UserService {
+	
+	private EmailService emailService;
+	
+	public UserService(EmailService emailService) {
+		super();
+		this.emailService = emailService;
+	}
+	
+	public void registerUser() {
+		System.out.println("Registered User Successfully");
+		emailService.sendEmail("n.akhila@gmail");
+	}
+}

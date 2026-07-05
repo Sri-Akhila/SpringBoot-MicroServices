@@ -1,0 +1,22 @@
+package com.webapp.customer.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import com.webapp.customer.model.Customer;
+import com.webapp.customer.service.CustomerService;
+
+@Controller
+@RequestMapping("/customer")
+public class CustomerController {
+	
+	@Autowired
+	CustomerService customerService;
+	
+	@GetMapping("/createcustomer") 
+	public Customer createCustomer(Customer customer) {
+		return customerService.addcustomer(customer);
+	}
+}

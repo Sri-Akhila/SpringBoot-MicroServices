@@ -1,0 +1,5 @@
+package com.webapp.employee.repository;
+
+public interface EmployeeRepository {
+
+}

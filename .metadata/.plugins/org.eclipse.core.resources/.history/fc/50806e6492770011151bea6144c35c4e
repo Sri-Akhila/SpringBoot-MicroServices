@@ -1,0 +1,5 @@
+package com.webapp.customer.service;
+
+public class CustomerService {
+
+}
